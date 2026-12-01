@@ -1,0 +1,168 @@
+/* dm-serif-display-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'DM Serif Display';
+  font-style: normal;
+  font-weight: 400;
+  src: url('assets/fonts/dm-serif-display-v17-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* bebas-neue-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Bebas Neue';
+  font-style: normal;
+  font-weight: 400;
+  src: url('assets/fontsbebas-neue-v16-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* dm-serif-text-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'DM Serif Text';
+  font-style: normal;
+  font-weight: 400;
+  src: url('assets/fonts/dm-serif-text-v13-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+:root {
+  --font-heading: "Bebas Neue", sans-serif;
+  --font-display: "DM Serif Display", serif;
+  --font-text: "DM Serif Text", serif;
+}
+
+/* Gemeinsame Basis */
+.typo {
+  margin: 0;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+/* Navigation */
+.typo-nav {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  line-height: 1.29;
+}
+
+/* Intro: „Hi, ich bin …“ */
+.typo-intro {
+  font-family: var(--font-display);
+  font-size: 70px;
+  line-height: 1.29;
+}
+
+.typo-intro em {
+  font-style: italic;
+}
+
+/* Laufende Headline: „DESIGN THAT FEELS …“ */
+.typo-marquee {
+  font-family: var(--font-heading);
+  font-size: 200px;
+  line-height: normal;
+}
+
+/* „Designer“ / „Entwickler“ */
+.typo-role {
+  font-family: var(--font-heading);
+  font-size: 110px;
+  line-height: normal;
+}
+
+/* „Grafik“ / „Frontend“ */
+.typo-role-accent {
+  font-family: var(--font-display);
+  font-size: 45px;
+  font-style: italic;
+  line-height: normal;
+}
+
+/* Abschnittstitel: Skills, Portfolio, Testimonials */
+.typo-section-title {
+  font-family: var(--font-heading);
+  font-size: 48px;
+  line-height: 1.15;
+}
+
+/* Kleine Überschriften und Karten-Titel */
+.typo-card-title {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  line-height: normal;
+}
+
+/* Fließtext und Zitate */
+.typo-body {
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: normal;
+}
+
+/* Name unter einem Zitat */
+.typo-quote-name {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  line-height: normal;
+}
+
+/* Position / Unternehmen unter einem Zitat */
+.typo-caption {
+  font-family: var(--font-display);
+  font-size: 14px;
+  line-height: normal;
+}
+
+/* Skill-Kategorie: „Frontend“, „Design“ */
+.typo-skill-category {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+/* Skill-Bezeichnungen: TypeScript, JavaScript, HTML … */
+.typo-skill-name {
+  font-family: var(--font-skill);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Abweichender Schriftstil für „Angular“ */
+.typo-skill-name-serif {
+  font-family: var(--font-display);
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+/* Kontakt-Headline */
+.typo-contact-title {
+  font-family: var(--font-heading);
+  font-size: 150px;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+/* Kontakt-Einleitung */
+.typo-contact-copy {
+  font-family: var(--font-text);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* E-Mail, Telefon und Portfolio-Zähler */
+.typo-contact-detail {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+/* Formular-Labels */
+.typo-form-label {
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 1.24;
+}

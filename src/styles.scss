@@ -1,1 +1,21 @@
 /* You can add global styles to this file, and also import other style files */
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.content{
+    width: 100%;
+    max-width:1440px;
+    height: 100%;
+    margin:0 auto;
+}
+
+header, main, footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
