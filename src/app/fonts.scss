@@ -13,7 +13,7 @@
   font-family: 'Bebas Neue';
   font-style: normal;
   font-weight: 400;
-  src: url('assets/fontsbebas-neue-v16-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url('assets/fonts/bebas-neue-v16-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
 /* dm-serif-text-regular - latin */
@@ -41,20 +41,20 @@
 }
 
 /* Navigation */
-.typo-nav {
+nav {
   font-family: var(--font-heading);
   font-size: 18px;
   line-height: 1.29;
 }
 
 /* Intro: „Hi, ich bin …“ */
-.typo-intro {
+.skills__intro {
   font-family: var(--font-display);
   font-size: 70px;
   line-height: 1.29;
 }
 
-.typo-intro em {
+.skills__intro em {
   font-style: italic;
 }
 
@@ -66,14 +66,14 @@
 }
 
 /* „Designer“ / „Entwickler“ */
-.typo-role {
+.hero-role {
   font-family: var(--font-heading);
   font-size: 110px;
   line-height: normal;
 }
 
 /* „Grafik“ / „Frontend“ */
-.typo-role-accent {
+.hero-role-accent {
   font-family: var(--font-display);
   font-size: 45px;
   font-style: italic;
@@ -81,49 +81,49 @@
 }
 
 /* Abschnittstitel: Skills, Portfolio, Testimonials */
-.typo-section-title {
+.section-title {
   font-family: var(--font-heading);
   font-size: 48px;
   line-height: 1.15;
 }
 
 /* Kleine Überschriften und Karten-Titel */
-.typo-card-title {
+.card-title {
   font-family: var(--font-heading);
   font-size: 24px;
   line-height: normal;
 }
 
 /* Fließtext und Zitate */
-.typo-body {
+.body {
   font-family: var(--font-display);
   font-size: 16px;
   line-height: normal;
 }
 
 /* Name unter einem Zitat */
-.typo-quote-name {
+.quote-name {
   font-family: var(--font-heading);
   font-size: 16px;
   line-height: normal;
 }
 
 /* Position / Unternehmen unter einem Zitat */
-.typo-caption {
+.caption {
   font-family: var(--font-display);
   font-size: 14px;
   line-height: normal;
 }
 
 /* Skill-Kategorie: „Frontend“, „Design“ */
-.typo-skill-category {
+.skill-category {
   font-family: var(--font-heading);
   font-size: 16px;
   line-height: 1.45;
 }
 
 /* Skill-Bezeichnungen: TypeScript, JavaScript, HTML … */
-.typo-skill-name {
+.skill-name {
   font-family: var(--font-skill);
   font-size: 16px;
   font-weight: 700;
@@ -131,14 +131,14 @@
 }
 
 /* Abweichender Schriftstil für „Angular“ */
-.typo-skill-name-serif {
+.skill-name-serif {
   font-family: var(--font-display);
   font-size: 16px;
   line-height: 1.2;
 }
 
 /* Kontakt-Headline */
-.typo-contact-title {
+.contact-title {
   font-family: var(--font-heading);
   font-size: 150px;
   line-height: 0.9;
@@ -146,14 +146,14 @@
 }
 
 /* Kontakt-Einleitung */
-.typo-contact-copy {
+.contact-copy {
   font-family: var(--font-text);
   font-size: 20px;
   line-height: 1.5;
 }
 
 /* E-Mail, Telefon und Portfolio-Zähler */
-.typo-contact-detail {
+.contact-detail {
   font-family: var(--font-heading);
   font-size: 32px;
   line-height: 1.2;
@@ -161,7 +161,7 @@
 }
 
 /* Formular-Labels */
-.typo-form-label {
+.form-label {
   font-family: var(--font-text);
   font-size: 16px;
   line-height: 1.24;
