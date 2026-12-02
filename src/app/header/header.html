@@ -1,23 +1,45 @@
 <header>
-    <div class="content">
-        <img src="assets/icons/logo-fabiane-mueller.png" alt="logo Fabiane Müller">
-        <nav>
-            <ul>
-                <li><a routerLink="">Über mich</a></li>
-                <li><a routerLink="">Meine Skills</a></li>
-                <li><a routerLink="">Portfolio</a></li>
-                <li><a routerLink="">Bewertungen</a></li>
-                <li><a routerLink="">Kontakt</a></li>
-            </ul>            
-        </nav>
-        <div class="header__contact">
-            <div class="lang-box">
-                <a routerLink="">DE</a>
-                <a routerLink="">EN</a>
-            </div>
-            <div class="phone-box">
-                <a routerLink="tel:01795668873">anrufen: 0179 5668873</a>
-            </div>
+  <div class="content">
+    <div class="header__grid">
+
+      <img src="assets/icons/logo-fabiane-mueller.png" alt="Logo Fabiane Müller">
+
+      <nav class="header__nav">
+        <ul>
+          <li><a routerLink="">Über mich</a></li>
+          <li><a routerLink="">Meine Skills</a></li>
+          <li><a routerLink="">Portfolio</a></li>
+          <li><a routerLink="">Bewertungen</a></li>
+          <li><a routerLink="">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__contact">
+        <div class="lang-box">
+          <a routerLink="">DE</a>
+          <a routerLink="">EN</a>
         </div>
+        <div class="phone-box">
+          <a href="tel:+491795668873" class="btn btn--secondary btn--small">
+            Anrufen: 0179 5668873
+          </a>
+        </div>
+      </div>
+
+      <button class="header__mobile-nav" aria-label="Menü öffnen">
+        <img src="assets/icons/Burger-Icon.svg" alt="">
+      </button>
+
     </div>
+  </div>
+
+  <nav class="header__mobile-menu">
+    <ul>
+      <li><a routerLink="">Über mich</a></li>
+      <li><a routerLink="">Meine Skills</a></li>
+      <li><a routerLink="">Portfolio</a></li>
+      <li><a routerLink="">Bewertungen</a></li>
+      <li><a routerLink="">Kontakt</a></li>
+    </ul>
+  </nav>
 </header>

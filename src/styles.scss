@@ -1,5 +1,5 @@
 /* You can add global styles to this file, and also import other style files */
-
+@use './app/fonts';
 *{
     box-sizing: border-box;
     margin: 0;
@@ -19,3 +19,36 @@ header, main, footer{
     justify-content: center;
 }
 
+
+a{
+    color: #000;
+    text-decoration: none;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    font-family: var(--font-heading);
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 16px;
+
+    &--primary {
+        background: #000;
+        color: #fff;
+    }
+
+    &--secondary {
+        background: transparent;
+        color: #000;
+    }
+
+    &--small {
+        padding: 4px 8px;
+    }
+}
