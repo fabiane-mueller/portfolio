@@ -6,11 +6,10 @@ import {Intro} from './intro/intro';
 import {Skills} from './skills/skills';
 import {Portfolio} from './portfolio/portfolio';
 import {Testimonials} from './testimonials/testimonials';
-import {Contact} from './contact/contact';
 import {Footer} from './footer/footer';
 
 @Component({
-  imports: [RouterOutlet, Header, Hero, Intro, Skills, Portfolio, Testimonials, Contact, Footer],
+  imports: [RouterOutlet, Header, Hero, Intro, Skills, Portfolio, Testimonials, Footer],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',
