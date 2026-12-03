@@ -25,30 +25,64 @@ a{
     text-decoration: none;
 }
 
+
 .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 6px 12px;
-    border: 1px solid #000;
-    border-radius: 5px;
-    font-family: var(--font-heading);
-    text-decoration: none;
-    cursor: pointer;
-    font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid #000;
+  border-radius: 5px;
+  font-family: var(--font-heading);
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 16px;
 
-    &--primary {
-        background: #000;
-        color: #fff;
+  &::after {
+    content: "";
+    display: inline-block;
+    width: 5px;
+    height: 13px;
+    background-image: url('/assets/icons/arrow-black.svg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    transition: width 0.2s ease;
+  }
+
+  &:hover::after {
+    width: 13px;
+    background-image: url('/assets/icons/arrows-black.svg');
+  }
+
+  &--primary {
+    background: #000;
+    color: #fff;
+
+    &::after {
+      background-image: url('/assets/icons/arrow-white.svg');
     }
 
-    &--secondary {
-        background: transparent;
-        color: #000;
+    &:hover::after {
+      background-image: url('/assets/icons/arrows-white.svg');
     }
+  }
 
-    &--small {
-        padding: 4px 8px;
-    }
+  &--secondary {
+    background: transparent;
+    color: #000;
+  }
+
+  &--small {
+    padding: 4px 8px;
+  }
+}
+
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: center;
+  gap: 20px;
 }
