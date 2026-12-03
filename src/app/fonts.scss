@@ -25,6 +25,14 @@
   src: url('/assets/fonts/dm-serif-text-v13-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'DM Serif Display';
+  font-style: italic;
+  font-weight: 400;
+  src: url('/assets/fonts/dm-serif-display-v17-latin-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
 :root {
   --font-heading: "Bebas Neue", sans-serif;
   --font-display: "DM Serif Display", serif;
@@ -38,6 +46,13 @@
   font-style: normal;
   letter-spacing: 0;
   text-transform: none;
+}
+
+
+h2 {
+  font-family: var(--font-heading);
+  font-size: 110px;
+  line-height: normal;
 }
 
 /* Navigation */
@@ -66,19 +81,10 @@ nav {
 }
 
 /* „Designer“ / „Entwickler“ */
-.hero-role {
-  font-family: var(--font-heading);
-  font-size: 110px;
-  line-height: normal;
-}
+
 
 /* „Grafik“ / „Frontend“ */
-.hero-role-accent {
-  font-family: var(--font-display);
-  font-size: 45px;
-  font-style: italic;
-  line-height: normal;
-}
+
 
 /* Abschnittstitel: Skills, Portfolio, Testimonials */
 .section-title {

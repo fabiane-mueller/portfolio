@@ -20,12 +20,7 @@ header {
   }
 }
 
-.header__grid {
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  align-items: center;
-  gap: 20px;
-}
+
 
 .header__nav {
   grid-column: span 5;
