@@ -1,0 +1,63 @@
+
+.testimonials {
+
+  &__slider {
+    width: 100%;
+  }
+
+  &__track {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: center;
+    gap: 20px;
+  }
+
+  &__quote-card {
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 25px 20px;
+    text-align: center;
+  }
+
+  &__quote-card-text {
+    color: #767676;
+
+    &--black {
+      color: #000;
+    }
+  }
+
+  &__quote-card-name {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    padding-top: 20px;
+  }
+}
+
+// MOBILE
+@media (max-width: 768px) {
+
+  .testimonials {
+
+    &__slider {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    &__track {
+      display: flex;
+      gap: 15px;
+    }
+
+    &__quote-card {
+      flex: 0 0 85%;
+      scroll-snap-align: center;
+    }
+  }
+}

@@ -13,6 +13,13 @@
   --color-rust: #C65432;
   --color-purple: #994090;
   --color-purple-light: #B57AA6;
+
+  --spacing-xs:8px;
+  --spacing-s:16px;
+  --spacing-m:32px;
+  --spacing-l:48px;
+  --spacing-xl:64px;
+  --spacing-xxl:96px
 }
 
 body{
@@ -28,11 +35,7 @@ body{
     margin:0 auto;
 }
 
-header, main, footer{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
+
 
 
 a{
