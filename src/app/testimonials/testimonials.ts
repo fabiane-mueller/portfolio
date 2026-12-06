@@ -6,4 +6,7 @@ import { Component } from '@angular/core';
   styleUrl: './testimonials.scss',
   templateUrl: './testimonials.html',
 })
-export class Testimonials {}
+export class Testimonials {
+
+  
+}

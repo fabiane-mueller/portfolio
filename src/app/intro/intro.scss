@@ -83,6 +83,17 @@ overflow-x: hidden;
     font-size: 45px;
     line-height: 3.5rem;
   }
+  .intro__card {
+   &--three-cols {
+    grid-column: span 6;
+  }
+
+  &--two-cols {
+    grid-column: span 6;
+  }
+
+
+}
 }
 
 @media (max-width: 480px) {
@@ -91,3 +102,5 @@ overflow-x: hidden;
     line-height: 2.75rem;
   }
 }
+
+

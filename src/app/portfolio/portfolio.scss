@@ -91,3 +91,25 @@
     }
   }
 }
+
+
+@media (max-width: 768px) {
+  .portfolio {
+    &__project-card {
+      grid-template-columns: 1fr;
+    }
+
+    &__project-leftbox,
+    &__project-image {
+      grid-column: 1;
+    }
+
+    &__project-leftbox {
+      grid-template-columns: 1fr;
+    }
+
+    &__project-content {
+      grid-column: 1;
+    }
+  }
+}
