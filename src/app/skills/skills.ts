@@ -6,4 +6,11 @@ import { Component } from '@angular/core';
   styleUrl: './skills.scss',
   templateUrl: './skills.html',
 })
-export class Skills {}
+export class Skills {
+ menuData = {
+  icon: 'assets/img/learning-me.png',
+  activeIcon: 'assets/img/learning-me-active.png'
+};
+
+myImgSrc = this.menuData.icon;
+}

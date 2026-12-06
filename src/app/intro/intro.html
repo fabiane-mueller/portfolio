@@ -1,35 +1,56 @@
 <section class="intro">
     <div class="content">
-        <div class="intro__hi">
-            <p> Hi, ich bin <img src="assets/icons/smiley-intro.svg"> <em>Fabiane</em> aus Siegen <img
-                    src="assets/icons/siegen-intro.svg"> Ich verbinde <img
-                    src="assets/icons/design-intro.svg"><em>Design</em> und <img src="assets/icons/code-intro.svg">
-                <em>Frontend-Entwicklung</em>,um kreative Ideen zum Leben zu erwecken. <img
-                    src="assets/icons/leben-intro.svg"></p>
+        <div class="grid">
+            <div class="intro__hi">
+                <p #introText>
+                    Hi, ich bin <img src="assets/icons/smiley-intro.svg" alt="">
+                    <em>Fabiane</em> aus <br>
+                    Siegen <img src="assets/icons/siegen-intro.svg" alt="">
+                    Ich verbinde <em>Design</em> <br>
+                    <img src="assets/icons/design-intro.svg" alt="">
+                    und <em>Frontend-Entwicklung</em>,
+                    <img src="assets/icons/code-intro.png" alt="">
+                    um kreative Ideen zum Leben zu erwecken.
+                    <img src="assets/icons/leben-intro.svg" alt="">
+                </p>
+            </div>
         </div>
-        <div class="intro__facts">
-            <div class="intro__card">
+        <div class="intro__facts grid">
+            <div class="intro__card intro__card--three-cols">
                 <h4 class="intro__card-title">18+ Jahre Erfahrung</h4>
                 <p class="intro__card-text">Erfahrung in Design und visueller Kommunikation </p>
             </div>
-            <div class="intro__card">
+            <div class="intro__card  intro__card--two-cols">
                 <h4 class="intro__card-title">Mein Blickwinkel</h4>
                 <p class="intro__card-text">Ich denke visuell, arbeite lösungsorientiert und liebe Details.</p>
             </div>
-            <div class="intro__card">
+            <div class="intro__card intro__card--three-cols">
                 <h4 class="intro__card-title">Sweet Spot: Design meets code</h4>
                 <p class="intro__card-text">Das Beste aus Gestaltung und Entwicklung verbinden.</p>
             </div>
-            <div class="intro__card">
+            <div class="intro__card  intro__card--two-cols">
                 <h4 class="intro__card-title">Open to work remote</h4>
             </div>
             <div class="intro__secret">
-                <div class="intro__secret-image"><img src="assets/icons/secret.svg" alt="Icon Secret"></div>
-                <p class="intro__secret-text"><span>Psst!</span> Erzähl mir was privates!</p>
+                <div class="intro__secret-image"><img src="assets/icons/pssst.gif" alt="Icon Secret"></div>
             </div>
         </div>
-        <div class="intro__marquee">
-            <p>Design taht feels · code that works</p>
+
+
+    </div>
+    <div class="intro__marquee">
+        <div class="marquee">
+        <!-- Group 1: original content -->
+        <div class="marquee__track">
+            <div class="marquee__item"><p>Design that feels · </p></div>
+            <div class="marquee__item"><p>code that works · </p></div>
+        </div>
+        <!-- Group 2: copy for the loop -->
+        <div class="marquee__track" aria-hidden="true">
+            <div class="marquee__item"><p>Design that feels · </p></div>
+            <div class="marquee__item"><p>code that works · </p></div>
         </div>
     </div>
+    </div>
+    
 </section>
