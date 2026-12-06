@@ -55,6 +55,13 @@ h2 {
   line-height: normal;
 }
 
+h3 {
+  font-family: var(--font-heading);
+  font-size: 45px;
+  margin-bottom: 15px;
+  line-height: normal;
+}
+
 /* Navigation */
 nav {
   font-family: var(--font-heading);
@@ -62,113 +69,3 @@ nav {
   line-height: 1.29;
 }
 
-/* Intro: „Hi, ich bin …“ */
-.skills__intro {
-  font-family: var(--font-display);
-  font-size: 70px;
-  line-height: 1.29;
-}
-
-.skills__intro em {
-  font-style: italic;
-}
-
-/* Laufende Headline: „DESIGN THAT FEELS …“ */
-.typo-marquee {
-  font-family: var(--font-heading);
-  font-size: 200px;
-  line-height: normal;
-}
-
-/* „Designer“ / „Entwickler“ */
-
-
-/* „Grafik“ / „Frontend“ */
-
-
-/* Abschnittstitel: Skills, Portfolio, Testimonials */
-.section-title {
-  font-family: var(--font-heading);
-  font-size: 48px;
-  line-height: 1.15;
-}
-
-/* Kleine Überschriften und Karten-Titel */
-.card-title {
-  font-family: var(--font-heading);
-  font-size: 24px;
-  line-height: normal;
-}
-
-/* Fließtext und Zitate */
-.body {
-  font-family: var(--font-display);
-  font-size: 16px;
-  line-height: normal;
-}
-
-/* Name unter einem Zitat */
-.quote-name {
-  font-family: var(--font-heading);
-  font-size: 16px;
-  line-height: normal;
-}
-
-/* Position / Unternehmen unter einem Zitat */
-.caption {
-  font-family: var(--font-display);
-  font-size: 14px;
-  line-height: normal;
-}
-
-/* Skill-Kategorie: „Frontend“, „Design“ */
-.skill-category {
-  font-family: var(--font-heading);
-  font-size: 16px;
-  line-height: 1.45;
-}
-
-/* Skill-Bezeichnungen: TypeScript, JavaScript, HTML … */
-.skill-name {
-  font-family: var(--font-skill);
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-/* Abweichender Schriftstil für „Angular“ */
-.skill-name-serif {
-  font-family: var(--font-display);
-  font-size: 16px;
-  line-height: 1.2;
-}
-
-/* Kontakt-Headline */
-.contact-title {
-  font-family: var(--font-heading);
-  font-size: 150px;
-  line-height: 0.9;
-  text-transform: uppercase;
-}
-
-/* Kontakt-Einleitung */
-.contact-copy {
-  font-family: var(--font-text);
-  font-size: 20px;
-  line-height: 1.5;
-}
-
-/* E-Mail, Telefon und Portfolio-Zähler */
-.contact-detail {
-  font-family: var(--font-heading);
-  font-size: 32px;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
-}
-
-/* Formular-Labels */
-.form-label {
-  font-family: var(--font-text);
-  font-size: 16px;
-  line-height: 1.24;
-}
