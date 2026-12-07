@@ -53,6 +53,7 @@
 
 .hero__title {
   opacity: 0.2;
+  margin-bottom: var(--spacing-l);
 }
 
 @media (max-width: 1400px) {
@@ -109,7 +110,7 @@
   .hero__role {
     font-size: 28px;
   }
-  h2 {
+  .hero__title {
     font-size: 50px;
     line-height: 3rem;
   }

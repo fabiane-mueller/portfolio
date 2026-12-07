@@ -1,5 +1,6 @@
 
 .testimonials {
+  margin: var(--spacing-xxl);
 
   &__slider {
     width: 100%;
@@ -31,6 +32,12 @@
     font-family: var(--font-heading);
     font-size: 18px;
     padding-top: 20px;
+  }
+
+  &__content{
+    .section-title{
+      margin: var(--spacing-xl) 0px;
+    }
   }
 }
 

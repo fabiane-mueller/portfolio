@@ -1,11 +1,17 @@
+
 .portfolio {
+
   // PROJEKTKARTE
   &__project-card {
+    position: sticky;
+    top: 10px;
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
     border: 1px solid #000;
     border-radius: 30px;
     overflow: hidden;
+    background-color: #fff;
+    margin-bottom: 30px;
 
     // Farbvarianten
     &:nth-of-type(1) {
@@ -33,6 +39,13 @@
     }
   }
 
+  // STICKY-ABSTÄNDE
+  @for $i from 1 through 3 {
+    &__project-card:nth-of-type(#{$i}) {
+      top: #{$i * 20}px;
+    }
+  }
+
   // LINKE PROJEKTSEITE
   &__project-leftbox {
     grid-column: span 6;
@@ -47,7 +60,7 @@
   }
 
   .btn {
-    margin: 10px 10px 10px 0px;
+    margin: 10px 10px 10px 0;
   }
 
   &__project-count {
@@ -92,7 +105,7 @@
   }
 }
 
-
+// MOBILE
 @media (max-width: 768px) {
   .portfolio {
     &__project-card {
