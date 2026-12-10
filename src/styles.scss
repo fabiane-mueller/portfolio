@@ -12,6 +12,7 @@
   --color-yellow: #FFD720;
   --color-orange: #FC673F;
   --color-pink: #FF86BB;
+  --color-white:#f5f5f5;
   
 
   --spacing-xs:8px;
@@ -27,6 +28,7 @@ body{
     font-family: var(--font-text);
     font-weight: normal;
     font-size: 1rem;
+    background-color: var(--color-white);
 }
 
 .content{
