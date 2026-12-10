@@ -6,4 +6,13 @@ import { Component } from '@angular/core';
   styleUrl: './intro.scss',
   templateUrl: './intro.html',
 })
-export class Intro {}
+export class Intro {
+  business = true;
+
+  loadPrivateContent(){
+    this.business = false;
+  }
+  loadBusinessContent(){
+    this.business = true;
+  }
+}

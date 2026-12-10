@@ -1,5 +1,5 @@
 .skills {
-  padding: var(--spacing-xxl) 0;
+  padding: var(--spacing-extreme) 0;
 
   &__content {
     text-align: center;
@@ -45,12 +45,18 @@
   }
 
   &__illustration {
-    grid-column: 2 / 4;
+    grid-column: 1 / 4;
     width: 100%;
-    max-width: 250px;
+    max-width: 100%;
     height: auto;
     align-self: end;
     margin-top: -100px;
+     transition: opacity 0.5s ease, transform 0.3s ease;
+
+      &.is-changing {
+      opacity: 0;
+      
+    }
   }
 
   &__message {
@@ -69,6 +75,48 @@
       margin: 0;
     }
   }
+  
+// MARQUEE
+
+.skills__marquee {
+  margin-top: var(--spacing-extreme);
+  background-color: #000;
+  border-top: 40px solid var(--color-blue);
+  overflow: hidden;
+}
+
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 25s linear infinite;
+
+  &__track {
+    display: flex;
+    gap: 24px;
+    padding: 0 12px;
+  }
+
+  &__item {
+    font-family: var(--font-heading);
+    font-size: 200px;
+    color: #fff;
+  }
+}
+
+
+
+
+// MARQUEE ANIMATION
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
 }
 
 .switch-role {

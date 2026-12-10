@@ -2,7 +2,6 @@
 header {
   width: 100%;
   padding: var(--spacing-s) 0;
-  border-top: 15px solid #91d6d8;
   background-color: white;
   font-family: 'Bebas Neue';
 
@@ -21,6 +20,7 @@ header {
 }
 
 
+// DESKTOP NAVIGATION
 
 .header__nav {
   grid-column: span 5;
@@ -38,16 +38,45 @@ header {
 
     a {
       text-decoration: none;
-      padding: 0 0 2px 0;
-      transition: all 0.2s;
-      border-bottom: 1px solid #fff;
-
-      &:hover {
-        border-bottom: 1px solid #000;
-      }
+      color: #000;
     }
   }
 }
+
+
+// ROLLING TEXT HOVER
+
+.header__link {
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+  line-height: 1;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+
+    .header__link-text {
+      transform: translateY(-50%);
+    }
+  }
+}
+
+.header__link-text {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s cubic-bezier(0.65, 0, 0.35, 1);
+
+  span {
+    display: block;
+    height: 1em;
+    line-height: 1;
+    white-space: nowrap;
+  }
+}
+
+
+// KONTAKT / SPRACHE
 
 .header__contact {
   grid-column: span 3;
@@ -73,6 +102,8 @@ header {
 }
 
 
+// MOBILE BUTTON
+
 .header__mobile-nav {
   display: none;
   border: none;
@@ -86,12 +117,15 @@ header {
 }
 
 
+// MOBILE MENU
+
 .header__mobile-menu {
   display: none;
 }
 
 
 // TABLET
+
 @media (max-width: 1100px) {
 
   header img {
@@ -114,6 +148,8 @@ header {
 }
 
 
+// MOBILE
+
 @media (max-width: 768px) {
 
   .header__grid {
@@ -126,11 +162,13 @@ header {
     width: 60px;
   }
 
+  // Desktop Navigation ausblenden
 
   .header__nav {
     display: none;
   }
 
+  // Kontaktbereich
 
   .header__contact {
     display: flex;
@@ -146,6 +184,7 @@ header {
     }
   }
 
+  // Burger Button
 
   .header__mobile-nav {
     display: flex;
@@ -158,6 +197,7 @@ header {
     }
   }
 
+  // Mobiles Menü
 
   .header__mobile-menu {
     display: block;
@@ -169,11 +209,9 @@ header {
     z-index: 1000;
     background-color: #90d4d6;
 
-
     transform: translateX(100%);
     visibility: hidden;
 
- 
     transition:
       transform 0.4s ease,
       visibility 0.4s;
@@ -199,10 +237,18 @@ header {
       }
     }
 
-
     &.is-open {
       transform: translateX(0);
       visibility: visible;
     }
+  }
+}
+
+
+// REDUZIERTE BEWEGUNG
+
+@media (prefers-reduced-motion: reduce) {
+  .header__link-text {
+    transition: none;
   }
 }
