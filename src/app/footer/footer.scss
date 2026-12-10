@@ -1,13 +1,20 @@
 .footer {
+  
+
+  &__main{
+    padding:20px 0px;
+  }
  
   &__headline{
      font-weight: normal;
   font-family: var(--font-heading);
+  padding: var(--spacing-xs) 0px;
   }
   &__main {
     background-color: #000;
     color: #fff;
   }
+
   &__contact {
     grid-column: 1 / 5; // 4 Spalten
   }
@@ -46,5 +53,6 @@
         border-bottom: 1px solid #767676;
         width: 100%;
     }
+    button{border:1px solid #fff}
   }
 }

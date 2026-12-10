@@ -3,8 +3,8 @@
         
             <h3 class="section-title">Meine Skills</h3>
             <div class="switch-role">
-                <button class="btn btn-secondary">Frontend</button>
-                <button class="btn btn-secondary">Design</button>
+                <button class="btn btn--secondary">Frontend</button>
+                <button class="btn btn--secondary">Design</button>
             </div>
             <div class="grid skills__grid">
                 <div class="skills__item">
@@ -46,12 +46,13 @@
             </div>
             <div class="skills__footer">
   <img
-    class="skills__illustration"
-    [src]="myImgSrc"
-    alt="Fabiane mit einer Illustration"
-    (mouseenter)="myImgSrc = menuData.activeIcon"
-    (mouseleave)="myImgSrc = menuData.icon"
-  />
+  class="skills__illustration"
+  [class.is-changing]="isImageChanging"
+  [src]="myImgSrc"
+  alt="Fabiane mit einer Illustration"
+  (mouseenter)="changeImage(menuData.activeIcon)"
+  (mouseleave)="changeImage(menuData.icon)"
+/>
 
   <div class="skills__message">
     <h4>Fehlt noch etwas? Challenge accepted.</h4>
@@ -62,5 +63,19 @@
   </div>
 </div>
        
+    </div>
+     <div class="skills__marquee">
+        <div class="marquee">
+        <!-- Group 1: original content -->
+        <div class="marquee__track">
+            <div class="marquee__item"><p>Design that feels · </p></div>
+            <div class="marquee__item"><p>code that works · </p></div>
+        </div>
+        <!-- Group 2: copy for the loop -->
+        <div class="marquee__track" aria-hidden="true">
+            <div class="marquee__item"><p>Design that feels · </p></div>
+            <div class="marquee__item"><p>code that works · </p></div>
+        </div>
+    </div>
     </div>
 </section>

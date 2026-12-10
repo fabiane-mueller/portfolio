@@ -4,22 +4,23 @@
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+    scroll-behavior: smooth;
 }
 
 :root {
-  --color-turquoise-light: #93D5DB;
-  --color-turquoise-dark: #63A7A6;
-  --color-orange: #FEA666;
-  --color-rust: #C65432;
-  --color-purple: #994090;
-  --color-purple-light: #B57AA6;
+  --color-blue: #0074FF;
+  --color-yellow: #FFD720;
+  --color-orange: #FC673F;
+  --color-pink: #FF86BB;
+  
 
   --spacing-xs:8px;
   --spacing-s:16px;
   --spacing-m:32px;
   --spacing-l:48px;
   --spacing-xl:64px;
-  --spacing-xxl:96px
+  --spacing-xxl:96px;
+  --spacing-extreme:300px;
 }
 
 body{
@@ -89,7 +90,7 @@ a{
   }
 
   &--secondary {
-    background: #fff;
+    background: transparent;
     color: #000;
   }
 
@@ -115,7 +116,7 @@ a{
   display: flex;
   justify-content: center;
   gap: 8px;
-  margin-bottom: 65px;
+  margin-bottom: var(  --spacing-xl);
 
   .btn {
     font-size: 16px;
