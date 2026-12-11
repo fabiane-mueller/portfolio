@@ -6,11 +6,4 @@ import { Component } from '@angular/core';
   styleUrl: './portfolio.scss',
   templateUrl: './portfolio.html',
 })
-export class Portfolio {
-
-  cards = document.querySelectorAll("portfolio__project-card");
-
-  updateCardScale(){
-    this.cards.forEach
-  }
-}
+export class Portfolio {}
