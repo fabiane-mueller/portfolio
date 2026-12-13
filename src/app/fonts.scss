@@ -70,3 +70,27 @@ nav {
   line-height: 1.29;
 }
 
+
+
+// TABLET
+
+@media (max-width: 1100px) {
+
+h2 {
+  font-size: 60px;
+  line-height:6rem;
+}
+
+h3 {
+
+  font-size: 32px;
+
+}
+
+}
+
+
+// MOBILE
+
+@media (max-width: 768px) {
+}

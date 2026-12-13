@@ -1,7 +1,9 @@
 
 .hero {
   background-color: var(--color-pink);
-
+padding-top: 80px;
+position: sticky; 
+	top: 0; 
 
   .content {
     padding-top: 40px;
