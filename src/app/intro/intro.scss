@@ -1,6 +1,8 @@
 
 .intro {
 
+  background-color: var(--color-white);
+
   // INTRO TEXT
   &__hi {
     grid-column: 2 / 12;
@@ -236,20 +238,7 @@
     view-timeline-name: --intro-line;
     view-timeline-axis: block;
 
-    // WEISSE ABDECKFLÄCHE
-    &::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background-color: #fff;
-      z-index: 2;
-      pointer-events: none;
-
-      // ANIMATION
-      animation: intro-reveal linear both;
-      animation-timeline: --intro-line;
-      animation-range: entry 0% cover 40%;
-    }
+ 
   }
 }
 

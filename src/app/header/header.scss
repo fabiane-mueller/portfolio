@@ -1,5 +1,7 @@
 
 header {
+  position: fixed;
+  z-index: 9999;
   width: 100%;
   padding: var(--spacing-s) 0;
   background-color: white;
@@ -13,7 +15,7 @@ header {
   }
 
   img {
-    width: 90px;
+    width: 65px;
     height: auto;
     grid-column: span 2;
   }
@@ -24,13 +26,16 @@ header {
 
 .header__nav {
   grid-column: span 5;
+  display: flex;
+  align-items: center;
 
   ul {
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin: 0;
-    padding: 0;
+    padding: 8px 0 0 0;
+    gap:40px;
 
     li {
       list-style: none;
@@ -79,7 +84,7 @@ header {
 // KONTAKT / SPRACHE
 
 .header__contact {
-  grid-column: span 3;
+  grid-column: span 5;
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -89,14 +94,15 @@ header {
 
 .lang-box {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  gap: 10px;
 }
 
 .phone-box {
   white-space: nowrap;
 
   .btn {
-    color: #91d6d8;
+    color: var(--color-yellow);
     font-size: 18px;
   }
 }
@@ -110,9 +116,34 @@ header {
   background: transparent;
   padding: 0;
   cursor: pointer;
+  z-index: 999999;
 
-  img {
-    width: 25px;
+  .bar1,
+  .bar2,
+  .bar3 {
+    display: block;
+    width: 35px;
+    height: 3px;
+    background-color: #333;
+    margin: 3px 0;
+    transition: 0.4s;
+  }
+
+  // AKTIVER ZUSTAND: X
+
+  &.is-active {
+
+    .bar1 {
+      transform: translate(0, 10px) rotate(-45deg);
+    }
+
+    .bar2 {
+      opacity: 0;
+    }
+
+    .bar3 {
+      transform: translate(0, -8px) rotate(45deg);
+    }
   }
 }
 
@@ -152,7 +183,7 @@ header {
 
 @media (max-width: 768px) {
 
-  .header__grid {
+  header .grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 15px;
   }
@@ -162,13 +193,13 @@ header {
     width: 60px;
   }
 
-  // Desktop Navigation ausblenden
+  // DESKTOP NAVIGATION AUSBLENDEN
 
   .header__nav {
     display: none;
   }
 
-  // Kontaktbereich
+  // KONTAKTBEREICH
 
   .header__contact {
     display: flex;
@@ -184,20 +215,24 @@ header {
     }
   }
 
-  // Burger Button
+  // BURGER BUTTON
 
   .header__mobile-nav {
     display: flex;
     grid-column: 4;
     justify-content: flex-end;
     align-items: center;
+    flex-direction: column;
 
-    img {
-      width: 25px;
+    .bar1,
+    .bar2,
+    .bar3 {
+      width: 28px;
+      height: 3px;
     }
   }
 
-  // Mobiles Menü
+  // MOBILES MENÜ
 
   .header__mobile-menu {
     display: block;
@@ -207,7 +242,7 @@ header {
     width: 100%;
     height: 100dvh;
     z-index: 1000;
-    background-color: #90d4d6;
+    background-color: var(--color-orange);
 
     transform: translateX(100%);
     visibility: hidden;
@@ -237,10 +272,35 @@ header {
       }
     }
 
-    &.is-open {
-      transform: translateX(0);
+    &.header__mobile-menu--visible {
       visibility: visible;
+      transform: translateX(0);
     }
+  }
+}
+
+
+// KLEINE MOBILE GERÄTE
+
+@media (max-width: 468px) {
+
+  header .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  header img {
+    grid-column: span 1;
+    width: 60px;
+  }
+
+  .header__contact {
+    grid-column: span 4;
+    justify-content: flex-end;
+  }
+
+  .header__mobile-nav {
+    grid-column: span 1;
   }
 }
 
@@ -248,7 +308,8 @@ header {
 // REDUZIERTE BEWEGUNG
 
 @media (prefers-reduced-motion: reduce) {
-  .header__link-text {
+  .header__link-text,
+  .header__mobile-nav span {
     transition: none;
   }
 }

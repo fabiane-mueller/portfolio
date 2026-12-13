@@ -1,14 +1,15 @@
-
 <header>
   <div class="content">
     <div class="grid">
 
       <img src="assets/icons/logo-fabiane-mueller.png" alt="Logo Fabiane Müller">
 
+
+
       <nav class="header__nav">
         <ul>
           <li>
-            <a routerLink="" class="header__link">
+            <a href="#about" class="header__link">
               <span class="header__link-text">
                 <span>Über mich</span>
                 <span aria-hidden="true">Über mich</span>
@@ -17,7 +18,7 @@
           </li>
 
           <li>
-            <a routerLink="" class="header__link">
+            <a href="#skills" class="header__link">
               <span class="header__link-text">
                 <span>Meine Skills</span>
                 <span aria-hidden="true">Meine Skills</span>
@@ -26,7 +27,7 @@
           </li>
 
           <li>
-            <a routerLink="" class="header__link">
+            <a href="#portfolio" class="header__link">
               <span class="header__link-text">
                 <span>Portfolio</span>
                 <span aria-hidden="true">Portfolio</span>
@@ -35,7 +36,7 @@
           </li>
 
           <li>
-            <a routerLink="" class="header__link">
+            <a href="#reviews" class="header__link">
               <span class="header__link-text">
                 <span>Bewertungen</span>
                 <span aria-hidden="true">Bewertungen</span>
@@ -44,7 +45,7 @@
           </li>
 
           <li>
-            <a routerLink="" class="header__link">
+            <a href="#contact" class="header__link">
               <span class="header__link-text">
                 <span>Kontakt</span>
                 <span aria-hidden="true">Kontakt</span>
@@ -53,6 +54,8 @@
           </li>
         </ul>
       </nav>
+
+
 
       <div class="header__contact">
         <div class="lang-box">
@@ -67,20 +70,62 @@
         </div>
       </div>
 
-      <button class="header__mobile-nav" aria-label="Menü öffnen">
-        <img src="assets/icons/Burger-Icon.svg" alt="">
+      <button (click)="showMobileMenu()" class="header__mobile-nav" aria-label="Menü öffnen">
+        <span class="bar1"></span>
+        <span class="bar2"></span>
+        <span class="bar3"></span>
       </button>
 
     </div>
   </div>
 
-  <nav class="header__mobile-menu">
+  <nav id="mobileMenu" class="header__mobile-menu ">
     <ul>
-      <li><a routerLink="">Über mich</a></li>
-      <li><a routerLink="">Meine Skills</a></li>
-      <li><a routerLink="">Portfolio</a></li>
-      <li><a routerLink="">Bewertungen</a></li>
-      <li><a routerLink="">Kontakt</a></li>
-    </ul>
+          <li>
+            <a href="#about" class="header__link" (click)="showMobileMenu()">
+              <span class="header__link-text">
+                <span>Über mich</span>
+                <span aria-hidden="true">Über mich</span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a href="#skills" class="header__link" (click)="showMobileMenu()">
+              <span class="header__link-text">
+                <span>Meine Skills</span>
+                <span aria-hidden="true">Meine Skills</span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a href="#portfolio" class="header__link" (click)="showMobileMenu()">
+              <span class="header__link-text">
+                <span>Portfolio</span>
+                <span aria-hidden="true">Portfolio</span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a href="#reviews" class="header__link" (click)="showMobileMenu()">
+              <span class="header__link-text">
+                <span>Bewertungen</span>
+                <span aria-hidden="true">Bewertungen</span>
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a href="#contact" class="header__link" (click)="showMobileMenu()">
+              <span class="header__link-text">
+                <span>Kontakt</span>
+                <span aria-hidden="true">Kontakt</span>
+              </span>
+            </a>
+          </li>
+        </ul>
   </nav>
+
 </header>
