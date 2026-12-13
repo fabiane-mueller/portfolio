@@ -1,22 +1,19 @@
 
 .hero {
+  background-color: var(--color-pink);
 
-  // HERO CONTAINER
+
   .content {
-    background-color: var(--color-pink);
-    border-radius: 50px;
     padding-top: 40px;
-    overflow: hidden;
   }
 
-  // BILDER ÜBEREINANDER
   &__split {
     position: relative;
     width: 100%;
     height: 750px;
   }
 
-  // GEMEINSAME EINSTELLUNGEN
+
   &__left-side,
   &__right-side {
     position: absolute;
@@ -41,7 +38,7 @@
     }
   }
 
-  // LINKE SEITE
+
   &__left-side {
     z-index: 2;
     clip-path: inset(0 50% 0 0);
@@ -52,9 +49,8 @@
     }
   }
 
-  // RECHTE SEITE
   &__right-side {
-    z-index: 1;
+    z-index: 2;
     clip-path: inset(0 0 0 50%);
     transition: clip-path 0.8s ease, opacity 0.8s ease;
 
@@ -67,9 +63,8 @@
     }
   }
 
-  // HOVER AUF LINKEN BUTTON
+
   &__split:has(.hero__left-side .btn:hover) {
-
     .hero__left-side {
       clip-path: inset(0);
       z-index: 4;
@@ -77,12 +72,12 @@
 
     .hero__right-side {
       opacity: 0;
+      pointer-events: none;
     }
   }
 
-  // HOVER AUF RECHTEN BUTTON
+
   &__split:has(.hero__right-side .btn:hover) {
-
     .hero__right-side {
       clip-path: inset(0);
       z-index: 4;
@@ -90,10 +85,11 @@
 
     .hero__left-side {
       opacity: 0;
+      pointer-events: none;
     }
   }
 
-  // TYPOGRAFIE
+
   &__role {
     font-family: var(--font-display);
     font-size: 45px;
@@ -104,13 +100,13 @@
   }
 
   &__title {
-    color:var(--color-blue);
+    color: var(--color-blue);
     margin-bottom: var(--spacing-l);
   }
 }
 
 
-// TABLET / KLEINERE DESKTOPS
+// TABLET
 
 @media (max-width: 1400px) {
   .hero {
@@ -200,17 +196,71 @@
 }
 
 
-// TOUCH-GERÄTE
 
-@media (hover: none) {
-  .hero {
-    &__left-side {
-      clip-path: inset(0 50% 0 0) !important;
-    }
 
-    &__right-side {
-      clip-path: inset(0 0 0 50%) !important;
-      opacity: 1 !important;
-    }
+
+.hero__left-side .hero__image {
+  animation: image-from-top 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero__right-side .hero__image {
+  animation: image-from-bottom 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 0.15s;
+}
+
+
+.hero__left-side .hero__side-content,
+.hero__right-side .hero__side-content {
+  animation: text-reveal 0.8s ease-out both;
+  animation-delay: 0.6s;
+}
+
+
+// KEYFRAMES
+
+@keyframes image-from-top {
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes image-from-bottom {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes text-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__left-side .hero__image,
+  .hero__right-side .hero__image,
+  .hero__left-side .hero__side-content,
+  .hero__right-side .hero__side-content {
+    animation: none;
   }
 }
