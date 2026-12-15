@@ -1,7 +1,11 @@
-
+// INTRO
 .intro {
-
+  position: relative;
+  z-index: 20;
   background-color: var(--color-white);
+
+  // Schiebt den weißen Intro-Bereich etwas über den Hero
+  margin-top: -100px;
 
   // INTRO TEXT
   &__hi {
@@ -18,11 +22,10 @@
     }
   }
 
-
   // FACTS / SLIDER
   &__facts {
     width: 100%;
-    padding: 20px 0px;
+    padding: 20px 0;
     overflow: hidden;
   }
 
@@ -30,28 +33,23 @@
     display: flex;
     width: max-content;
     gap: 36px;
-    will-change: transform;
     animation: facts-scroll 30s linear infinite;
 
-    // SLIDER PAUSIERT BEI CARD-HOVER
+    // Slider pausiert beim Hover
     &:has(.intro__card:hover) {
       animation-play-state: paused;
     }
   }
 
-
   // CARDS
   &__card {
     position: relative;
-    z-index: 1;
-
     width: 430px;
     height: 430px;
     flex-shrink: 0;
-
     padding: 36px;
     border: 1px solid #d2d2d2;
-    border-radius:20px;
+    border-radius: 20px;
 
     display: flex;
     flex-direction: column;
@@ -61,16 +59,14 @@
     background-color: #fff;
     overflow: hidden;
 
-    // SANFTE HOVER-ANIMATION
     transform: scale(1);
     transform-origin: center;
     transition: transform 0.3s ease, border 0.2s ease;
 
     &:hover {
       transform: scale(1.04);
-      z-index: 10;
+      z-index: 2;
     }
-
 
     // CARD TITLE
     &-title {
@@ -79,9 +75,7 @@
       line-height: 1.2;
       font-weight: normal;
       margin: 0;
-      z-index: 1;
     }
-
 
     // CARD TEXT
     &-text {
@@ -93,55 +87,49 @@
       color: #777;
     }
 
+    // PRIVATE CARD
+    &--private {
+      position: relative;
+      background-color: var(--color-yellow);
+      font-size: 32px;
+      cursor: pointer;
+      overflow: hidden;
 
-    // SECRET CARD
-&--private {
-  position: relative;
-  background-color: var(--color-yellow);
-  font-size: 32px;
-  cursor: pointer;
-  overflow: hidden;
+      .psst-box {
+        position: relative;
+        display: flex;
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        align-items: center;
 
-  .psst-box {
-    position: relative;
-    display: flex;
-    width: 100%;
-    height: 100%;
-    flex-direction: column;
-    align-items: center;
+        img {
+          max-width: 80%;
+        }
 
-    img {
-      max-width: 80%;
-    }
+        .finger {
+          position: absolute;
+          bottom: 0;
+          width: 200px;
+          height: auto;
+          padding: 0;
+          transform: translateY(100%);
+          transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+      }
 
-    .finger {
-      position: absolute;
-      bottom: -0px;
-      width: 200px;
-      height: auto;
-      padding: 0;
+      &:hover {
+        border: 5px solid var(--color-pink);
 
-      transform: translateY(100%);
-      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        .psst-box .finger {
+          transform: translateY(0);
+        }
+      }
     }
   }
-
-  &:hover {
-    border: 5px solid var(--color-pink);
-
-    .psst-box .finger {
-      transform: translateY(0);
-    }
-  }
-}
-  }
-
-
-
 
   // TABLET / KLEINERE DESKTOPS
   @media (max-width: 1280px) {
-
     &__hi {
       font-size: 55px;
     }
@@ -152,9 +140,9 @@
     }
   }
 
-
   // TABLET
   @media (max-width: 768px) {
+    margin-top: -60px;
 
     &__hi {
       font-size: 45px;
@@ -170,7 +158,7 @@
       height: 340px;
       padding: 28px;
 
-      &--secret {
+      &--private {
         padding: 0;
       }
 
@@ -188,10 +176,8 @@
     }
   }
 
-
   // SMARTPHONE
   @media (max-width: 480px) {
-
     &__hi {
       font-size: 36px;
       line-height: 2.75rem;
@@ -206,7 +192,7 @@
       height: 320px;
       padding: 24px;
 
-      &--secret {
+      &--private {
         padding: 0;
       }
 
@@ -221,58 +207,15 @@
   }
 }
 
-
-// TEXT REVEAL
-.introtext {
-
-  &__line {
-    position: relative;
-    display: block;
-    width: fit-content;
-    max-width: 100%;
-    margin: 0 auto;
-    line-height: 1.2;
-    overflow: hidden;
-
-    // SCROLL TIMELINE
-    view-timeline-name: --intro-line;
-    view-timeline-axis: block;
-
- 
-  }
-}
-
-
-// KEYFRAMES
-@keyframes intro-reveal {
-
-  from {
-    transform: translateY(0);
-  }
-
-  to {
-    transform: translateY(101%);
-  }
-}
-
-
-// FACTS SCROLL
+// SLIDER ANIMATION
 @keyframes facts-scroll {
-
   to {
     transform: translateX(-50%);
   }
 }
 
-
-// REDUZIERTE BEWEGUNG
+// REDUCED MOTION
 @media (prefers-reduced-motion: reduce) {
-
-  .introtext__line::after {
-    animation: none;
-    display: none;
-  }
-
   .intro__track {
     animation: none;
   }

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93.34 97.44"><metadata><?xpacket begin="" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="XMP Core 6.0.0"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmpMM:DocumentID="xmp.did:cb9f5498-bb58-4572-8043-8c369e6bfb9b" xmpMM:InstanceID="xmp.iid:cb9f5498-bb58-4572-8043-8c369e6bfb9b" dcterms:provenance="https://cai-manifests.adobe.com/manifests/urn-c2pa-93d2af4d-58aa-4204-b162-79728308d073-adobe"> </rdf:Description></rdf:RDF></x:xmpmeta>
+<?xpacket end="w"?></metadata>
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #0473fa;
+      }
+
+      .cls-2 {
+        fill: #010203;
+      }
+    </style>
+  </defs>
+  <g id="Ebene_1-2" data-name="Ebene 1">
+    <g>
+      <path class="cls-2" d="M71.4,75.61c-2.82,10.31,4.25,18.42.53,21.23-4.3,3.24-19.24-7.42-25.04-13.55-10.41.81-20.52-1.46-29.29-7.04C.23,65.17-5,43.26,5.14,25.26,18.34,1.79,50.85-7.21,74.24,6.36c16.65,9.66,23.42,29.31,16.27,47.22C86.8,62.88,80.06,70.35,71.4,75.61Z"/>
+      <path class="cls-1" d="M53.88,84.43l-5.91-5.2c-9.52,1.02-19.3-.65-27.58-5.88C1.79,61.62-1.2,38.58,12.49,21.52S55.19-2.2,74.77,11.36c14.65,10.15,18.8,28.72,10.33,44.18-4.02,7.34-9.56,13.16-16.95,17.31-2.08,6.98-1.07,13.57.97,20.88C63.2,91.51,58.39,88.39,53.88,84.43Z"/>
+    </g>
+  </g>
+</svg>
