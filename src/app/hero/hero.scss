@@ -2,11 +2,13 @@
 .hero {
   background-color: var(--color-pink);
 padding-top: 80px;
-position: sticky; 
-	top: 0; 
+position: relative;
+
 
   .content {
     padding-top: 40px;
+    position: sticky; 
+	top: 0; 
   }
 
   &__split {

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_2" data-name="Ebene 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 123.04 159.47"><metadata><?xpacket begin="" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="XMP Core 6.0.0"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:xmp="http://ns.adobe.com/xap/1.0/" xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmpMM:DocumentID="xmp.did:cb9f5498-bb58-4572-8043-8c369e6bfb9b" xmpMM:InstanceID="xmp.iid:cb9f5498-bb58-4572-8043-8c369e6bfb9b" dcterms:provenance="https://cai-manifests.adobe.com/manifests/urn-c2pa-e51137cb-322f-4816-ae2d-538a626cf77d-adobe"> </rdf:Description></rdf:RDF></x:xmpmeta>
+<?xpacket end="w"?></metadata>
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f8779f;
+      }
+
+      .cls-2 {
+        fill: #040101;
+      }
+
+      .cls-3 {
+        fill: #f9769f;
+      }
+
+      .cls-4 {
+        fill: #f977a0;
+      }
+
+      .cls-5 {
+        fill: #fefefe;
+      }
+
+      .cls-6 {
+        fill: #fa652b;
+      }
+    </style>
+  </defs>
+  <g id="Ebene_1-2" data-name="Ebene 1">
+    <g>
+      <path class="cls-2" d="M6.34,158.56c-1.43.82-2.71,1.05-3.69.83s-2.95-1.34-2.61-2.89l11.2-50.54L84.82,7.25c3.95-5.31,9.8-7.88,16.25-7.12,4.92.28,8.72,2.98,12.45,5.62,10.65,7.54,12.53,20.77,4.82,31.28l-72.57,98.94L6.34,158.56Z"/>
+      <g>
+        <rect class="cls-6" x="13.34" y="63.59" width="107.51" height="11.4" transform="translate(-28.48 82.27) rotate(-53.66)"/>
+        <path class="cls-4" d="M27.73,106.84c-3.5-1.27-6.52-1.53-10.57-2.15l20.81-28.07L83.3,15.89l8.09,4.88L27.73,106.84Z"/>
+        <polygon class="cls-3" points="45.64 129.37 41.87 119.63 84.45 61.55 105.25 32.82 111.38 39.82 45.64 129.37"/>
+        <path class="cls-5" d="M41.97,133.6l-21.91,12.74c-2.05-5.29-6.13-8.73-11.67-10.08l6.13-27.52C31.04,108.45,39.55,117.42,41.97,133.6Z"/>
+        <path class="cls-1" d="M118.97,26.05c-.73,4.18-3.02,7.45-5.45,10.7-7.45-10.28-16.68-17.99-27.78-23.92,2.46-4.4,6.07-7.92,10.98-8.75C106.63,2.42,121.2,13.23,118.97,26.05Z"/>
+      </g>
+    </g>
+  </g>
+</svg>

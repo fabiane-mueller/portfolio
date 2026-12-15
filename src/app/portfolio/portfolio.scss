@@ -1,85 +1,56 @@
-
 .portfolio {
     position: relative;
+    background-color: var(--color-white);
 
-    // SCROLL-STRECKE
-    &__sequence {
-        height: 400vh;
-        view-timeline-name: --portfolio-scroll;
-        view-timeline-axis: block;
-    }
-
-    // STICKY-FLÄCHE
-    &__stage {
-        position: sticky;
-        top: 0;
-        height: 100vh;
-        overflow: hidden;
-        background-color: #fff;
-        z-index: 2;
-    }
-
-    // ÜBERSCHRIFT UND BUTTONS
+    // ÜBERSCHRIFT
     &__content {
-        position: relative;
-        z-index: 5;
-        padding-top: 40px;
-        text-align: center;
+        position: sticky;
+        top: 40px;
+        z-index: 0;
 
-        animation: intro-in linear both;
-        animation-timeline: --portfolio-scroll;
-        animation-range: cover 0% cover 15%;
+        padding-top: 40px;
+        padding-bottom: 40px;
+
+        text-align: center;
+        background-color: var(--color-white);
     }
 
     .switch-role {
         display: flex;
         justify-content: center;
         gap: 8px;
-        margin-bottom: 0;
+    }
+
+    // BEREICH FÜR DIE PROJEKTKARTEN
+    &__cards {
+        position: relative;
     }
 
     // PROJEKTKARTEN
     &__project-card {
-        position: absolute;
+        position: sticky;
         top: 180px;
-        left: 0;
+
         width: 100%;
-        height: calc(100vh );
+        height: calc(100vh - 220px);
 
-        display: block;
-        border: 1px solid #000;
-        
         overflow: hidden;
-        background-color: #fff;
+        border: 1px solid #000;
 
-        // ERSTE KARTE
-        &:nth-child(2) {
+        &--one {
             z-index: 1;
-            animation: first-card linear both;
-            animation-timeline: --portfolio-scroll;
-            animation-range: cover 0% cover 100%;
-background-color: var(--color-blue);
-           
+            background-color: var(--color-blue);
         }
 
-        // ZWEITE KARTE
-        &:nth-child(3) {
+        &--two {
             z-index: 2;
-            animation: second-card linear both;
-            animation-timeline: --portfolio-scroll;
-            animation-range: cover 0% cover 100%;
-background-color: var(--color-orange);
-            
+            background-color: var(--color-orange);
         }
 
-        // DRITTE KARTE
-        &:nth-child(4) {
+        &--three {
             z-index: 3;
-            animation: third-card linear both;
-            animation-timeline: --portfolio-scroll;
-            animation-range: cover 0% cover 100%;
             background-color: var(--color-pink);
-           
+            margin-bottom: 100vh;
         }
     }
 
@@ -87,17 +58,21 @@ background-color: var(--color-orange);
     &__project-inner {
         width: 100%;
         height: 100%;
+
         display: grid;
         grid-template-columns: repeat(12, minmax(0, 1fr));
+
         margin: 0 auto;
     }
 
     // LINKE SEITE
     &__project-leftbox {
         grid-column: span 6;
+
         display: grid;
         grid-template-columns: repeat(6, minmax(0, 1fr));
         align-items: center;
+
         padding: 40px 0;
         min-width: 0;
     }
@@ -134,14 +109,17 @@ background-color: var(--color-orange);
         }
     }
 
-    .btn {
-        margin: 10px 10px 10px 0;
+    &__project-footer {
+        .btn {
+            margin: 10px 10px 10px 0;
+        }
     }
 
     // RECHTE SEITE
     &__project-image {
         grid-column: span 6;
         min-width: 0;
+
         display: flex;
         align-items: center;
         justify-content: center;
@@ -155,68 +133,23 @@ background-color: var(--color-orange);
     }
 }
 
-// ANIMATION ÜBERSCHRIFT
-@keyframes intro-in {
-    from {
-        transform: translateY(0px);
-    }
 
-    to {
-        transform: translateY(100);
-    }
-}
-
-// ANIMATION KARTE 1
-@keyframes first-card {
-    0%, 10% {
-        transform: translateY(100%);
-    }
-
-    18%, 100% {
-        transform: translateY(0);
-    }
-}
-
-// ANIMATION KARTE 2
-@keyframes second-card {
-    0%, 35% {
-        transform: translateY(100%);
-    }
-
-    45%, 100% {
-        transform: translateY(20px);
-    }
-}
-
-// ANIMATION KARTE 3
-@keyframes third-card {
-    0%, 65% {
-        transform: translateY(100%);
-    }
-
-    75%, 100% {
-        transform: translateY(40px);
-    }
-}
-
-// MOBILE
+// TABLET UND SMARTPHONE
 @media (max-width: 768px) {
     .portfolio {
-        &__sequence {
-            height: 400vh;
-        }
-
         &__content {
-            padding-top: 40px;
+            top: 40px;
+            padding-top: 20px;
         }
 
         &__project-card {
-            top: 180px;
-            height: calc(100vh - 210px);
+            top: 140px;
+            height: calc(100vh - 180px);
         }
 
         &__project-inner {
             grid-template-columns: 1fr;
+            grid-template-rows: 1fr 1fr;
         }
 
         &__project-leftbox,
@@ -240,7 +173,8 @@ background-color: var(--color-orange);
         &__project-image {
             img {
                 width: 100%;
-                height: auto;
+                height: 100%;
+                object-fit: cover;
             }
         }
     }
