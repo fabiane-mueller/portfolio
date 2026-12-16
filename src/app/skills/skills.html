@@ -5,12 +5,12 @@
 
     <div class="skills__sequence">
 
-       
+
         <div class="skills__stage">
 
             <div class="content skills__content">
 
-               
+
                 <div class="skills__intro">
 
                     <div class="skills__titlebox">
@@ -27,73 +27,38 @@
                     </div>
 
                     <div class="switch-role">
-                        <button class="btn btn--secondary">Frontend</button>
-                        <button class="btn btn--secondary">Design</button>
+
+                        <button (click)="changeCategory('frontend')" class="btn btn--secondary">Frontend</button>
+                        <button (click)="changeCategory('design')" class="btn btn--secondary">Design</button>
                     </div>
 
                 </div>
 
-                <!-- ANIMIERTER BEREICH -->
+
                 <div class="skills__main">
-
-                    <!-- LINKS: LOGOS -->
                     <div class="skills__left">
-
                         <div class="skills__grid">
+                            <div class="skills__grid">
 
-                            <!-- ERSTE GRUPPE -->
-                            <div class="skills__stack">
-                                <div class="skills__item">
-                                    <img src="assets/icons/angular.svg" alt="Angular">
-                                    <span>Angular</span>
+                                @for (group of currentSkills; track $index) {
+
+                                <div class="skills__stack">
+
+                                    @for (item of group.skills; track item.skillName) {
+
+                                    <div class="skills__item">
+                                        <img [src]="'assets/icons/' + item.icon" [alt]="item.skillName">
+                                        <span>{{ item.skillName }}</span>
+                                    </div>
+
+                                    }
+
                                 </div>
 
-                                <div class="skills__item">
-                                    <img src="assets/icons/typescript.svg" alt="TypeScript">
-                                    <span>TypeScript</span>
-                                </div>
+                                }
 
-                                <div class="skills__item">
-                                    <img src="assets/icons/javascript.svg" alt="JavaScript">
-                                    <span>JavaScript</span>
-                                </div>
                             </div>
 
-                            <!-- ZWEITE GRUPPE -->
-                            <div class="skills__stack">
-                                <div class="skills__item">
-                                    <img src="assets/icons/html.svg" alt="HTML">
-                                    <span>HTML</span>
-                                </div>
-
-                                <div class="skills__item">
-                                    <img src="assets/icons/css.svg" alt="CSS">
-                                    <span>CSS</span>
-                                </div>
-
-                                <div class="skills__item">
-                                    <img src="assets/icons/git.svg" alt="Git">
-                                    <span>Git</span>
-                                </div>
-                            </div>
-
-                            <!-- DRITTE GRUPPE -->
-                            <div class="skills__stack">
-                                <div class="skills__item">
-                                    <img src="assets/icons/scrum.svg" alt="Scrum">
-                                    <span>Scrum</span>
-                                </div>
-
-                                <div class="skills__item">
-                                    <img src="assets/icons/api.svg" alt="REST API">
-                                    <span>REST-API</span>
-                                </div>
-
-                                <div class="skills__item">
-                                    <img src="assets/icons/material.svg" alt="Material Design">
-                                    <span>Material Design</span>
-                                </div>
-                            </div>
 
                         </div>
 
@@ -110,8 +75,13 @@
                     </div>
 
                     <!-- RECHTS: ILLUSTRATION -->
-                    <div>
-                        <img id="learningImage" class="skills__illustration" src="assets/img/learning-me.png" alt="" />
+                    <div class="skills_image-wrapper" (mouseenter)="showLearningImage()" (mouseleave)="hideLearningImage()">
+                        @if (!learningImageVisible) { <img id="learningImage" class="skills__illustration"
+                            src="assets/img/learning-me.png" alt="" />
+                        }
+                        @else {
+                        <img id="learningImage" class="skills__illustration" src="assets/img/learning-me-active.png"  alt="" />
+                        }
                     </div>
 
                 </div>
