@@ -4,167 +4,192 @@
 
         <!-- ÜBERSCHRIFT -->
         <div class="content portfolio__content">
+
             <h3 class="section-title">Mein Portfolio</h3>
 
             <div class="switch-role">
-                <button class="btn btn--secondary">Frontend</button>
-                <button class="btn btn--secondary">Design</button>
+
+                <button [class.btn--active]="isActive('frontend', activeCategory())"
+                    (click)="changeCategory('frontend'); hideSubmenu()" class="btn btn--secondary">
+                    FrontEnd
+                </button>
+
+                <div class="design-menu">
+
+                    <button [class.btn--active]="isActive('design', activeCategory())"
+                        (click)="changeCategory('design'); showSubmenu()" class="btn btn--secondary">
+                        Design
+                    </button>
+
+                    <div class="design-submenu" [class.design-submenu--visible]="submenuVisible()" id="designSubmenu">
+                        <button (click)="changeDesignCategory('digitalesDesign')" class="btn">digitales Design</button>
+                        <button (click)="changeDesignCategory('print')" class="btn">Print</button>
+                        <button (click)="changeDesignCategory('logos')" class="btn">Logos</button>
+                        <button (click)="changeDesignCategory('books')" class="btn">Books</button>
+                    </div>
+
+                </div>
+
             </div>
+
         </div>
 
 
+        <!-- PROJEKTKARTEN -->
         <div class="portfolio__cards">
 
-            <!-- PROJEKT 1 -->
-            <div class="portfolio__project-card portfolio__project-card--one">
+            @if (activeCategory() === 'frontend') {
+
+            @for (item of frontendPortfolio; track $index) {
+
+            <div class="portfolio__project-card" [class.portfolio__project-card--one]="item.count === 1"
+                [class.portfolio__project-card--two]="item.count === 2"
+                [class.portfolio__project-card--three]="item.count === 3"
+                [class.portfolio__project-card--four]="item.count === 4"
+                [class.portfolio__project-card--five]="item.count === 5"
+                [class.portfolio__project-card--six]="item.count === 6">
 
                 <div class="content portfolio__project-inner">
 
                     <div class="portfolio__project-leftbox">
+
                         <div class="portfolio__project-content">
 
-                            <span class="portfolio__project-count">1/3</span>
-                            <h4 class="portfolio__project-title">El Pollo Loco</h4>
+                            <span class="portfolio__project-count">
+                                {{ item.count }}/{{ frontendPortfolio.length }}
+                            </span>
+
+                            <h4 class="portfolio__project-title">
+                                {{ item.title }}
+                            </h4>
 
                             <div class="portfolio__project-labels">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
+                                @for (label of item.labels; track label) {
+                                <span>{{ label }}</span>
+                                }
                             </div>
 
                             <p class="portfolio__project-desc">
-                                El Pollo Loco – ein Jump’n’Run, bei dem ich
-                                objektbasierte Programmierung, JavaScript und
-                                interaktive Spiellogik in ein kleines,
-                                lebendiges Abenteuer verwandelt habe.
+                                {{ item.description }}
                             </p>
 
                             <div class="portfolio__project-footer">
-                                <a href="#" class="btn btn--primary">Live Test</a>
-                                <a href="#" class="btn btn--secondary">GitHub</a>
+
+                                <a [href]="item.primButtonLink" class="btn btn--primary">
+                                    {{ item.primButtonText }}
+                                </a>
+
+                                @if (item.secondButtonText) {
+                                <a [href]="item.secondButtonLink" class="btn btn--secondary">
+                                    {{ item.secondButtonText }}
+                                </a>
+                                }
+
                             </div>
 
                         </div>
+
                     </div>
 
-                    <div class="portfolio__project-image">
-                        <img src="assets/img/el-pollo-loco.png" alt="El Pollo Loco">
-                    </div>
 
-                </div>
-            </div>
+                    <div class="portfolio__project-image"> <img [src]="item.image" [alt]="item.title">
 
-
-            <!-- PROJEKT 2 -->
-            <div class="portfolio__project-card portfolio__project-card--two">
-
-                <div class="content portfolio__project-inner">
-
-                    <div class="portfolio__project-leftbox">
-                        <div class="portfolio__project-content">
-
-                            <span class="portfolio__project-count">2/3</span>
-                            <h4 class="portfolio__project-title">Projektname 2</h4>
-
-                            <div class="portfolio__project-labels">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
-
-                            <p class="portfolio__project-desc">
-                                Hier kommt die Beschreibung deines zweiten Projekts hin.
-                            </p>
-
-                            <div class="portfolio__project-footer">
-                                <a href="#" class="btn btn--primary">Live Test</a>
-                                <a href="#" class="btn btn--secondary">GitHub</a>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <div class="portfolio__project-image">
-                        <img src="assets/img/el-pollo-loco.png" alt="Projekt 2">
                     </div>
 
                 </div>
+
             </div>
 
+            }
 
-            <!-- PROJEKT 3 -->
-            <div class="portfolio__project-card portfolio__project-card--three">
+            } @else {
 
-                <div class="content portfolio__project-inner">
-
-                    <div class="portfolio__project-leftbox">
-                        <div class="portfolio__project-content">
-
-                            <span class="portfolio__project-count">3/3</span>
-                            <h4 class="portfolio__project-title">Projektname 3</h4>
-
-                            <div class="portfolio__project-labels">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
-
-                            <p class="portfolio__project-desc">
-                                Hier kommt die Beschreibung deines dritten Projekts hin.
-                            </p>
-
-                            <div class="portfolio__project-footer">
-                                <a href="#" class="btn btn--primary">Live Test</a>
-                                <a href="#" class="btn btn--secondary">GitHub</a>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <div class="portfolio__project-image">
-                        <img src="assets/img/el-pollo-loco.png" alt="Projekt 3">
-                    </div>
-
-                </div>
-            </div>
-
-<!-- PROJEKT 4 -->
+            @if(activeDesignCategory()==='logos'){
             <div class="portfolio__project-card portfolio__project-card--four">
+                <div class="content portfolio__project-inner portfolio__project-inner--logos">
+                    <img src="/assets/img/logos/logo-zoe-luke.jpeg">
+                    <img src="/assets/img/logos/logo-aphora.png">
+                    <img src="/assets/img/logos/logo-nageldesign.jpeg">
+                    <img src="/assets/img/logos/logo-barks-balance.png">
+                    <img style="padding:15px;" src="/assets/img/logos/colibri-artworks-logo.png">
+                    <img style="padding:15px;" src="/assets/img/logos/Logo-Volle-Kanne.png">
+
+                </div>
+
+            </div>
+            }
+            @else{
+
+            @for (item of designPortfolio[activeDesignCategory()]; track $index) {
+
+            <div class="portfolio__project-card" [class.portfolio__project-card--one]="item.count === 1"
+                [class.portfolio__project-card--two]="item.count === 2"
+                [class.portfolio__project-card--three]="item.count === 3"
+                [class.portfolio__project-card--four]="item.count === 4"
+                [class.portfolio__project-card--five]="item.count === 5"
+                [class.portfolio__project-card--six]="item.count === 6">
 
                 <div class="content portfolio__project-inner">
 
                     <div class="portfolio__project-leftbox">
+
                         <div class="portfolio__project-content">
 
-                            <span class="portfolio__project-count">3/3</span>
-                            <h4 class="portfolio__project-title">Projektname 3</h4>
+                            <span class="portfolio__project-count">
+                                {{ item.count }}/{{ designPortfolio[activeDesignCategory()].length }}
+                            </span>
+
+                            <h4 class="portfolio__project-title">
+                                {{ item.title }}
+                            </h4>
 
                             <div class="portfolio__project-labels">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
+                                @for (label of item.labels; track label) {
+                                <span>{{ label }}</span>
+                                }
                             </div>
 
                             <p class="portfolio__project-desc">
-                                Hier kommt die Beschreibung deines dritten Projekts hin.
+                                {{ item.description }}
                             </p>
 
                             <div class="portfolio__project-footer">
-                                <a href="#" class="btn btn--primary">Live Test</a>
-                                <a href="#" class="btn btn--secondary">GitHub</a>
+
+                                <a [href]="item.primButtonLink" class="btn btn--primary">
+                                    {{ item.primButtonText }}
+                                </a>
+
+                                @if (item.secondButtonText) {
+                                <a [href]="item.secondButtonLink" class="btn btn--secondary">
+                                    {{ item.secondButtonText }}
+                                </a>
+                                }
+
                             </div>
 
                         </div>
+
                     </div>
 
-                    <div class="portfolio__project-image">
-                        <img src="assets/img/el-pollo-loco.png" alt="Projekt 3">
+
+                    <div class="portfolio__project-image" [class]="item.extraClass">
+
+                        <img [src]="item.image" [alt]="item.title">
+
                     </div>
 
                 </div>
+
             </div>
+            }
+            }
+
+            }
+
             <div style="height:400px"></div>
+
         </div>
+
     </div>
 
 </section>

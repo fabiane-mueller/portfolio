@@ -1,7 +1,6 @@
-
 header {
   position: fixed;
-  z-index: 9999;
+  z-index: 999;
   width: 100%;
   padding: var(--spacing-s) 0;
   background-color: white;
@@ -21,7 +20,6 @@ header {
   }
 }
 
-
 // DESKTOP NAVIGATION
 
 .header__nav {
@@ -35,7 +33,7 @@ header {
     align-items: center;
     margin: 0;
     padding: 8px 0 0 0;
-    gap:40px;
+    gap: 40px;
 
     li {
       list-style: none;
@@ -48,7 +46,6 @@ header {
   }
 }
 
-
 // ROLLING TEXT HOVER
 
 .header__link {
@@ -60,7 +57,6 @@ header {
 
   &:hover,
   &:focus-visible {
-
     .header__link-text {
       transform: translateY(-50%);
     }
@@ -79,7 +75,6 @@ header {
     white-space: nowrap;
   }
 }
-
 
 // KONTAKT / SPRACHE
 
@@ -107,7 +102,6 @@ header {
   }
 }
 
-
 // MOBILE BUTTON
 
 .header__mobile-nav {
@@ -132,7 +126,6 @@ header {
   // AKTIVER ZUSTAND: X
 
   &.is-active {
-
     .bar1 {
       transform: translate(0, 10px) rotate(-45deg);
     }
@@ -147,18 +140,15 @@ header {
   }
 }
 
-
 // MOBILE MENU
 
 .header__mobile-menu {
   display: none;
 }
 
-
 // TABLET
 
 @media (max-width: 1100px) {
-
   header img {
     grid-column: span 2;
     width: 60px;
@@ -178,11 +168,9 @@ header {
   }
 }
 
-
 // MOBILE
 
 @media (max-width: 768px) {
-
   header .grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 15px;
@@ -279,11 +267,9 @@ header {
   }
 }
 
-
 // KLEINE MOBILE GERÄTE
 
 @media (max-width: 468px) {
-
   header .grid {
     grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 15px;
@@ -303,7 +289,6 @@ header {
     grid-column: span 1;
   }
 }
-
 
 // REDUZIERTE BEWEGUNG
 
